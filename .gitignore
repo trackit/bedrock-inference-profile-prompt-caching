@@ -1,0 +1,11 @@
+node_modules/
+dist/
+agent/build/
+__pycache__/
+.terraform/
+*.tfstate*
+*.tfvars
+cdk.out/
+.sst/
+sst-env.d.ts
+.DS_Store

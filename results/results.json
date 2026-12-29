@@ -1,0 +1,1487 @@
+[
+ {
+  "stack": "terraform",
+  "mode": "arn",
+  "repeat": 0,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4825,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 4918,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 96
+   },
+   {
+    "input": 5026,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 25
+   },
+   {
+    "input": 5063,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 48
+   },
+   {
+    "input": 5119,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 48
+   },
+   {
+    "input": 5182,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 29
+   }
+  ],
+  "totals": {
+   "input": 30133,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 298
+  },
+  "warned": true,
+  "input_side_usd": 0.06629260000000001,
+  "total_usd": 0.06957060000000001
+ },
+ {
+  "stack": "terraform",
+  "mode": "arn",
+  "repeat": 1,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4824,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 4917,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 87
+   },
+   {
+    "input": 5016,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 26
+   },
+   {
+    "input": 5054,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 48
+   },
+   {
+    "input": 5110,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 45
+   },
+   {
+    "input": 5170,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 52
+   }
+  ],
+  "totals": {
+   "input": 30091,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 310
+  },
+  "warned": true,
+  "input_side_usd": 0.06620020000000001,
+  "total_usd": 0.06961020000000001
+ },
+ {
+  "stack": "terraform",
+  "mode": "arn",
+  "repeat": 2,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4830,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 4923,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 97
+   },
+   {
+    "input": 5032,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 25
+   },
+   {
+    "input": 5069,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 48
+   },
+   {
+    "input": 5125,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 45
+   },
+   {
+    "input": 5185,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 29
+   }
+  ],
+  "totals": {
+   "input": 30164,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 296
+  },
+  "warned": true,
+  "input_side_usd": 0.0663608,
+  "total_usd": 0.0696168
+ },
+ {
+  "stack": "terraform",
+  "mode": "hook",
+  "repeat": 0,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4825,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4825,
+    "output": 97
+   },
+   {
+    "input": 4,
+    "cache_write": 107,
+    "cache_read": 4920,
+    "output": 42
+   },
+   {
+    "input": 4,
+    "cache_write": 54,
+    "cache_read": 5027,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5081,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 63,
+    "cache_read": 5137,
+    "output": 59
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5200,
+   "cache_read": 24990,
+   "output": 346
+  },
+  "warned": false,
+  "input_side_usd": 0.0170973,
+  "total_usd": 0.0209033
+ },
+ {
+  "stack": "terraform",
+  "mode": "hook",
+  "repeat": 1,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4822,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4822,
+    "output": 93
+   },
+   {
+    "input": 4,
+    "cache_write": 103,
+    "cache_read": 4917,
+    "output": 25
+   },
+   {
+    "input": 4,
+    "cache_write": 37,
+    "cache_read": 5020,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5057,
+    "output": 45
+   },
+   {
+    "input": 4,
+    "cache_write": 60,
+    "cache_read": 5113,
+    "output": 61
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5173,
+   "cache_read": 24929,
+   "output": 324
+  },
+  "warned": false,
+  "input_side_usd": 0.01701634,
+  "total_usd": 0.02058034
+ },
+ {
+  "stack": "terraform",
+  "mode": "hook",
+  "repeat": 2,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4824,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4824,
+    "output": 102
+   },
+   {
+    "input": 4,
+    "cache_write": 112,
+    "cache_read": 4919,
+    "output": 26
+   },
+   {
+    "input": 4,
+    "cache_write": 38,
+    "cache_read": 5031,
+    "output": 45
+   },
+   {
+    "input": 4,
+    "cache_write": 53,
+    "cache_read": 5069,
+    "output": 45
+   },
+   {
+    "input": 4,
+    "cache_write": 60,
+    "cache_read": 5122,
+    "output": 31
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5182,
+   "cache_read": 24965,
+   "output": 301
+  },
+  "warned": false,
+  "input_side_usd": 0.01704505,
+  "total_usd": 0.02035605
+ },
+ {
+  "stack": "terraform",
+  "mode": "strategy",
+  "repeat": 0,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4826,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4826,
+    "output": 92
+   },
+   {
+    "input": 4,
+    "cache_write": 102,
+    "cache_read": 4921,
+    "output": 39
+   },
+   {
+    "input": 4,
+    "cache_write": 51,
+    "cache_read": 5023,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5074,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 63,
+    "cache_read": 5130,
+    "output": 30
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5193,
+   "cache_read": 24974,
+   "output": 309
+  },
+  "warned": false,
+  "input_side_usd": 0.01707629,
+  "total_usd": 0.02047529
+ },
+ {
+  "stack": "terraform",
+  "mode": "strategy",
+  "repeat": 1,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4817,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4817,
+    "output": 93
+   },
+   {
+    "input": 4,
+    "cache_write": 103,
+    "cache_read": 4912,
+    "output": 25
+   },
+   {
+    "input": 4,
+    "cache_write": 37,
+    "cache_read": 5015,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5052,
+    "output": 45
+   },
+   {
+    "input": 4,
+    "cache_write": 60,
+    "cache_read": 5108,
+    "output": 29
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5168,
+   "cache_read": 24904,
+   "output": 292
+  },
+  "warned": false,
+  "input_side_usd": 0.01699984,
+  "total_usd": 0.020211840000000002
+ },
+ {
+  "stack": "terraform",
+  "mode": "strategy",
+  "repeat": 2,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4826,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4826,
+    "output": 93
+   },
+   {
+    "input": 4,
+    "cache_write": 103,
+    "cache_read": 4921,
+    "output": 39
+   },
+   {
+    "input": 4,
+    "cache_write": 51,
+    "cache_read": 5024,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5075,
+    "output": 45
+   },
+   {
+    "input": 4,
+    "cache_write": 60,
+    "cache_read": 5131,
+    "output": 31
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5191,
+   "cache_read": 24977,
+   "output": 308
+  },
+  "warned": false,
+  "input_side_usd": 0.01707112,
+  "total_usd": 0.020459119999999997
+ },
+ {
+  "stack": "cdk",
+  "mode": "arn",
+  "repeat": 0,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4827,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 4920,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 93
+   },
+   {
+    "input": 5025,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 25
+   },
+   {
+    "input": 5062,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 48
+   },
+   {
+    "input": 5118,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 48
+   },
+   {
+    "input": 5181,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 58
+   }
+  ],
+  "totals": {
+   "input": 30133,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 324
+  },
+  "warned": true,
+  "input_side_usd": 0.06629260000000001,
+  "total_usd": 0.0698566
+ },
+ {
+  "stack": "cdk",
+  "mode": "arn",
+  "repeat": 1,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4828,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 4921,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 94
+   },
+   {
+    "input": 5027,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 25
+   },
+   {
+    "input": 5064,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 48
+   },
+   {
+    "input": 5120,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 45
+   },
+   {
+    "input": 5180,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 34
+   }
+  ],
+  "totals": {
+   "input": 30140,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 298
+  },
+  "warned": true,
+  "input_side_usd": 0.066308,
+  "total_usd": 0.069586
+ },
+ {
+  "stack": "cdk",
+  "mode": "arn",
+  "repeat": 2,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4827,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 4920,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 93
+   },
+   {
+    "input": 5025,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 25
+   },
+   {
+    "input": 5062,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 48
+   },
+   {
+    "input": 5118,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 45
+   },
+   {
+    "input": 5178,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 31
+   }
+  ],
+  "totals": {
+   "input": 30130,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 294
+  },
+  "warned": true,
+  "input_side_usd": 0.066286,
+  "total_usd": 0.06952
+ },
+ {
+  "stack": "cdk",
+  "mode": "hook",
+  "repeat": 0,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4824,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4824,
+    "output": 94
+   },
+   {
+    "input": 4,
+    "cache_write": 104,
+    "cache_read": 4919,
+    "output": 25
+   },
+   {
+    "input": 4,
+    "cache_write": 37,
+    "cache_read": 5023,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5060,
+    "output": 45
+   },
+   {
+    "input": 4,
+    "cache_write": 60,
+    "cache_read": 5116,
+    "output": 65
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5176,
+   "cache_read": 24942,
+   "output": 329
+  },
+  "warned": false,
+  "input_side_usd": 0.01702602,
+  "total_usd": 0.02064502
+ },
+ {
+  "stack": "cdk",
+  "mode": "hook",
+  "repeat": 1,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4822,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4822,
+    "output": 93
+   },
+   {
+    "input": 4,
+    "cache_write": 103,
+    "cache_read": 4917,
+    "output": 25
+   },
+   {
+    "input": 4,
+    "cache_write": 37,
+    "cache_read": 5020,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5057,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 63,
+    "cache_read": 5113,
+    "output": 62
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5176,
+   "cache_read": 24929,
+   "output": 328
+  },
+  "warned": false,
+  "input_side_usd": 0.01702459,
+  "total_usd": 0.02063259
+ },
+ {
+  "stack": "cdk",
+  "mode": "hook",
+  "repeat": 2,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4824,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4824,
+    "output": 94
+   },
+   {
+    "input": 4,
+    "cache_write": 104,
+    "cache_read": 4919,
+    "output": 25
+   },
+   {
+    "input": 4,
+    "cache_write": 37,
+    "cache_read": 5023,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5060,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 63,
+    "cache_read": 5116,
+    "output": 60
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5179,
+   "cache_read": 24942,
+   "output": 327
+  },
+  "warned": false,
+  "input_side_usd": 0.01703427,
+  "total_usd": 0.02063127
+ },
+ {
+  "stack": "cdk",
+  "mode": "strategy",
+  "repeat": 0,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4821,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4821,
+    "output": 93
+   },
+   {
+    "input": 4,
+    "cache_write": 103,
+    "cache_read": 4916,
+    "output": 40
+   },
+   {
+    "input": 4,
+    "cache_write": 52,
+    "cache_read": 5019,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5071,
+    "output": 45
+   },
+   {
+    "input": 4,
+    "cache_write": 60,
+    "cache_read": 5127,
+    "output": 54
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5187,
+   "cache_read": 24954,
+   "output": 332
+  },
+  "warned": false,
+  "input_side_usd": 0.01705759,
+  "total_usd": 0.02070959
+ },
+ {
+  "stack": "cdk",
+  "mode": "strategy",
+  "repeat": 1,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4824,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4824,
+    "output": 94
+   },
+   {
+    "input": 4,
+    "cache_write": 104,
+    "cache_read": 4919,
+    "output": 25
+   },
+   {
+    "input": 4,
+    "cache_write": 37,
+    "cache_read": 5023,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5060,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 63,
+    "cache_read": 5116,
+    "output": 58
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5179,
+   "cache_read": 24942,
+   "output": 325
+  },
+  "warned": false,
+  "input_side_usd": 0.01703427,
+  "total_usd": 0.02060927
+ },
+ {
+  "stack": "cdk",
+  "mode": "strategy",
+  "repeat": 2,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4824,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4824,
+    "output": 94
+   },
+   {
+    "input": 4,
+    "cache_write": 104,
+    "cache_read": 4919,
+    "output": 25
+   },
+   {
+    "input": 4,
+    "cache_write": 37,
+    "cache_read": 5023,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5060,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 63,
+    "cache_read": 5116,
+    "output": 31
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5179,
+   "cache_read": 24942,
+   "output": 298
+  },
+  "warned": false,
+  "input_side_usd": 0.01703427,
+  "total_usd": 0.02031227
+ },
+ {
+  "stack": "sst",
+  "mode": "arn",
+  "repeat": 0,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4829,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 4922,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 93
+   },
+   {
+    "input": 5027,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 40
+   },
+   {
+    "input": 5079,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 48
+   },
+   {
+    "input": 5135,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 48
+   },
+   {
+    "input": 5198,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 59
+   }
+  ],
+  "totals": {
+   "input": 30190,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 340
+  },
+  "warned": true,
+  "input_side_usd": 0.066418,
+  "total_usd": 0.070158
+ },
+ {
+  "stack": "sst",
+  "mode": "arn",
+  "repeat": 1,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4829,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 4922,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 79
+   },
+   {
+    "input": 5013,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 26
+   },
+   {
+    "input": 5051,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 48
+   },
+   {
+    "input": 5107,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 45
+   },
+   {
+    "input": 5167,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 34
+   }
+  ],
+  "totals": {
+   "input": 30089,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 284
+  },
+  "warned": true,
+  "input_side_usd": 0.0661958,
+  "total_usd": 0.0693198
+ },
+ {
+  "stack": "sst",
+  "mode": "arn",
+  "repeat": 2,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4825,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 4918,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 91
+   },
+   {
+    "input": 5021,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 25
+   },
+   {
+    "input": 5058,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 50
+   },
+   {
+    "input": 5116,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 47
+   },
+   {
+    "input": 5178,
+    "cache_write": 0,
+    "cache_read": 0,
+    "output": 53
+   }
+  ],
+  "totals": {
+   "input": 30116,
+   "cache_write": 0,
+   "cache_read": 0,
+   "output": 318
+  },
+  "warned": true,
+  "input_side_usd": 0.06625520000000001,
+  "total_usd": 0.06975320000000002
+ },
+ {
+  "stack": "sst",
+  "mode": "hook",
+  "repeat": 0,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4826,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4826,
+    "output": 93
+   },
+   {
+    "input": 4,
+    "cache_write": 103,
+    "cache_read": 4921,
+    "output": 26
+   },
+   {
+    "input": 4,
+    "cache_write": 38,
+    "cache_read": 5024,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5062,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 63,
+    "cache_read": 5118,
+    "output": 29
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5181,
+   "cache_read": 24951,
+   "output": 296
+  },
+  "warned": false,
+  "input_side_usd": 0.01704076,
+  "total_usd": 0.020296759999999997
+ },
+ {
+  "stack": "sst",
+  "mode": "hook",
+  "repeat": 1,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4821,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4821,
+    "output": 97
+   },
+   {
+    "input": 4,
+    "cache_write": 107,
+    "cache_read": 4916,
+    "output": 25
+   },
+   {
+    "input": 4,
+    "cache_write": 37,
+    "cache_read": 5023,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5060,
+    "output": 45
+   },
+   {
+    "input": 4,
+    "cache_write": 60,
+    "cache_read": 5116,
+    "output": 29
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5176,
+   "cache_read": 24936,
+   "output": 296
+  },
+  "warned": false,
+  "input_side_usd": 0.01702536,
+  "total_usd": 0.020281360000000002
+ },
+ {
+  "stack": "sst",
+  "mode": "hook",
+  "repeat": 2,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4823,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4823,
+    "output": 97
+   },
+   {
+    "input": 4,
+    "cache_write": 107,
+    "cache_read": 4918,
+    "output": 25
+   },
+   {
+    "input": 4,
+    "cache_write": 37,
+    "cache_read": 5025,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5062,
+    "output": 45
+   },
+   {
+    "input": 4,
+    "cache_write": 60,
+    "cache_read": 5118,
+    "output": 55
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5178,
+   "cache_read": 24946,
+   "output": 322
+  },
+  "warned": false,
+  "input_side_usd": 0.01703196,
+  "total_usd": 0.02057396
+ },
+ {
+  "stack": "sst",
+  "mode": "strategy",
+  "repeat": 0,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4825,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4825,
+    "output": 93
+   },
+   {
+    "input": 4,
+    "cache_write": 103,
+    "cache_read": 4920,
+    "output": 25
+   },
+   {
+    "input": 4,
+    "cache_write": 37,
+    "cache_read": 5023,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5060,
+    "output": 45
+   },
+   {
+    "input": 4,
+    "cache_write": 60,
+    "cache_read": 5116,
+    "output": 55
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5176,
+   "cache_read": 24944,
+   "output": 318
+  },
+  "warned": false,
+  "input_side_usd": 0.01702624,
+  "total_usd": 0.020524240000000003
+ },
+ {
+  "stack": "sst",
+  "mode": "strategy",
+  "repeat": 1,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4823,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4823,
+    "output": 88
+   },
+   {
+    "input": 4,
+    "cache_write": 98,
+    "cache_read": 4918,
+    "output": 36
+   },
+   {
+    "input": 4,
+    "cache_write": 48,
+    "cache_read": 5016,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5064,
+    "output": 45
+   },
+   {
+    "input": 4,
+    "cache_write": 60,
+    "cache_read": 5120,
+    "output": 64
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5180,
+   "cache_read": 24941,
+   "output": 333
+  },
+  "warned": false,
+  "input_side_usd": 0.01703691,
+  "total_usd": 0.02069991
+ },
+ {
+  "stack": "sst",
+  "mode": "strategy",
+  "repeat": 2,
+  "sent_to": [
+   "application-inference-profile"
+  ],
+  "calls": [
+   {
+    "input": 4,
+    "cache_write": 4827,
+    "cache_read": 0,
+    "output": 52
+   },
+   {
+    "input": 2,
+    "cache_write": 95,
+    "cache_read": 4827,
+    "output": 93
+   },
+   {
+    "input": 4,
+    "cache_write": 103,
+    "cache_read": 4922,
+    "output": 25
+   },
+   {
+    "input": 4,
+    "cache_write": 37,
+    "cache_read": 5025,
+    "output": 48
+   },
+   {
+    "input": 4,
+    "cache_write": 56,
+    "cache_read": 5062,
+    "output": 45
+   },
+   {
+    "input": 4,
+    "cache_write": 60,
+    "cache_read": 5118,
+    "output": 68
+   }
+  ],
+  "totals": {
+   "input": 22,
+   "cache_write": 5178,
+   "cache_read": 24954,
+   "output": 331
+  },
+  "warned": false,
+  "input_side_usd": 0.01703284,
+  "total_usd": 0.02067384
+ }
+]

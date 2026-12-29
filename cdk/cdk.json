@@ -1,0 +1,4 @@
+{
+  "app": "tsx app.ts",
+  "context": { "region": "eu-west-3", "modelId": "eu.anthropic.claude-sonnet-5-5", "name": "profile-cache-demo" }
+}
