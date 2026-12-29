@@ -112,9 +112,10 @@ in `scripts/compare.py`.
 - **Validate names early in Terraform.** Bedrock checks the profile's name and description only on creation, so a comma
   in the description passes `plan` and fails `apply`. The `precondition` blocks in
   [`terraform/main.tf`](terraform/main.tf) catch it at plan time.
-- **Not only Claude.** With an application profile ARN, Strands can't identify any model. In the requests we built with
-  Strands 1.71.0, Nova and GPT-6 Sol get cache points with their normal IDs, so they lose them the same way. We only
-  measured the cost for Claude.
+- **Which models are affected.** Models that need explicit cache points: we also saw Amazon Nova Pro and Nova 2 Lite
+  lose all caching with the ARN as model ID, and the hook fixed it. GPT-6.1 Sol, GPT-5.5, Grok 4.7, Kimi K3.1 and Amazon
+  Ergo 1.0 kept their caching either way, because Bedrock caches them automatically. Don't use the forced
+  `strategy="anthropic"` outside Claude: all seven of these models rejected the request.
 
 ## License
 
