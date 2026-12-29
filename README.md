@@ -34,7 +34,7 @@ Share of input tokens read from cache, over the same five-question conversation:
 | xAI Grok 4.7 | 80% | request rejected | 81% |
 | Moonshot Kimi K3.1 | 82% | request rejected | 82% |
 
-Claude and Nova need cache points in the request. Bedrock cached the other models without them. Raw data:
+Claude and Nova only reported cached tokens when the request had cache points. Bedrock cached the other models without them. Raw data:
 [`results/results.json`](results/results.json) for Claude and [`results/models.json`](results/models.json) for the rest.
 
 ## Two fixes
