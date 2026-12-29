@@ -1,31 +1,65 @@
-# Bedrock inference profiles without losing prompt caching
+# Bedrock inference profiles and prompt caching in Strands
 
-A [Strands](https://strandsagents.com) agent on Amazon Bedrock AgentCore that calls Claude through a tagged
-**application inference profile** and still gets **prompt caching**. The same example is deployed three ways:
-[Terraform](terraform), [AWS CDK](cdk) and [SST](sst).
+When you pass an Amazon Bedrock **application inference profile** ARN to [Strands](https://strandsagents.com), Strands no
+longer knows which model it is calling. With Claude and Amazon Nova, that turns off automatic **prompt caching**.
+
+This repository shows the problem, compares two fixes across eight models, and deploys a working agent on Amazon Bedrock
+AgentCore with [Terraform](terraform), [AWS CDK](cdk) or [SST](sst).
 
 ## The problem
 
-You can't tag a Bedrock model call. To split your Bedrock bill by team, application, environment or customer, you create
-an application inference profile, tag it, and call the model through the profile's ARN.
-
-The obvious way to do that in Strands turns prompt caching off:
+An application inference profile is one way to see what each application spends on Bedrock. You tag the profile and call
+the model through its ARN:
 
 ```python
 BedrockModel(model_id=profile_arn, cache_config=CacheConfig(strategy="auto"))
 ```
 
-`strategy="auto"` uses the model ID to decide whether the model supports caching. A profile ARN ends in an opaque ID,
-such as `application-inference-profile/abc123def456`, so Strands can't tell that Claude is behind it and adds no cache
-points. The calls still succeed. The only sign is a logged warning that the model "does not support automatic caching".
+The ARN ends in an opaque ID, such as `application-inference-profile/abc123def456`. Strands picks model-specific settings
+from the model ID, so it can't tell which model this is and adds no cache points. The calls still succeed. Strands logs a
+warning that the model "does not support automatic caching".
 
-## The fix
+## Which models are affected
+
+Share of input tokens read from cache, over the same five-question conversation:
+
+| Model | ARN as model ID | ARN with `strategy="anthropic"` | ARN through the hook |
+|---|---:|---:|---:|
+| Claude Sonnet 5.5 | **0%** | 83% | 83% |
+| Amazon Nova Pro | **0%** | request rejected | 66% |
+| Amazon Nova 2 Lite | **0%** | request rejected | 82% |
+| Amazon Ergo 1.0 | 82% | request rejected | 82% |
+| OpenAI GPT-6.1 Sol | 83% | request rejected | 83% |
+| OpenAI GPT-5.5 | 82% | request rejected | 82% |
+| xAI Grok 4.7 | 80% | request rejected | 81% |
+| Moonshot Kimi K3.1 | 82% | request rejected | 82% |
+
+Claude and Nova need cache points in the request. Bedrock cached the other models without them. Raw data:
+[`results/results.json`](results/results.json) for Claude and [`results/models.json`](results/models.json) for the rest.
+
+## Two fixes
+
+### Claude: set the cache strategy
+
+Keep the ARN and choose the strategy yourself. This is the fix in the
+[Strands documentation](https://strandsagents.com/docs/user-guide/sdk/model-providers/amazon-bedrock/):
+
+```python
+BedrockModel(model_id=profile_arn, cache_config=CacheConfig(strategy="anthropic"))
+```
+
+Strands still doesn't know the model, so with Strands 1.71.0 two other things are missing from the request: the error
+status of failed tool calls, and the default output limit that Strands sets for Claude. You can set them yourself with
+`include_tool_result_status=True` and `max_tokens`. `scripts/compare_requests.py` prints the differences. We haven't
+measured their effect on answers.
+
+### Nova, or to keep every model setting: swap the ARN in with a hook
 
 Give Strands the real model ID, and swap in the ARN at the boto3 layer just before the request is sent
 ([`agent/inference_profile.py`](agent/inference_profile.py)):
 
 ```python
-model = BedrockModel(model_id="eu.anthropic.claude-sonnet-5-5", cache_config=CacheConfig(strategy="auto"))
+model = BedrockModel(model_id="eu.amazon.nova-2-lite-v1:0", cache_config=CacheConfig(strategy="auto"))
 
 def use_profile(params, **_):
     params["modelId"] = profile_arn
@@ -34,10 +68,9 @@ for operation in ("Converse", "ConverseStream"):
     model.client.meta.events.register(f"provide-client-params.bedrock-runtime.{operation}", use_profile)
 ```
 
-If you only use Claude and only need caching, `CacheConfig(strategy="anthropic")` with the ARN as `model_id` also works.
-We prefer the hook because Strands uses the model ID for other decisions too, such as how it formats tool results.
+This works for all the models above. It relies on boto3 events, not on a Strands feature, so test it when you upgrade.
 
-## Results
+## What it cost with Claude
 
 We ran the same five-question conversation (six model calls, a system prompt of about 4,800 tokens) three times per mode
 on each stack, 27 conversations in all. Token counts are averages per conversation.
@@ -46,17 +79,17 @@ on each stack, 27 conversations in all. Token counts are averages per conversati
 |---|---|---:|---:|---:|---:|---:|
 | Terraform | ARN as model ID | 30,129 | 0 | 0 | 301 | $0.0663 |
 | Terraform | **boto3 hook** | 22 | 5,185 | 24,961 | 324 | **$0.0171** |
-| Terraform | forced strategy | 22 | 5,184 | 24,952 | 303 | $0.0170 |
+| Terraform | `strategy="anthropic"` | 22 | 5,184 | 24,952 | 303 | $0.0170 |
 | CDK | ARN as model ID | 30,134 | 0 | 0 | 305 | $0.0663 |
 | CDK | **boto3 hook** | 22 | 5,177 | 24,938 | 328 | **$0.0170** |
-| CDK | forced strategy | 22 | 5,182 | 24,946 | 318 | $0.0170 |
+| CDK | `strategy="anthropic"` | 22 | 5,182 | 24,946 | 318 | $0.0170 |
 | SST | ARN as model ID | 30,132 | 0 | 0 | 314 | $0.0663 |
 | SST | **boto3 hook** | 22 | 5,178 | 24,944 | 305 | **$0.0170** |
-| SST | forced strategy | 22 | 5,178 | 24,946 | 327 | $0.0170 |
+| SST | `strategy="anthropic"` | 22 | 5,178 | 24,946 | 327 | $0.0170 |
 
-Including output tokens, a conversation cost **$0.0697 with the ARN as model ID and $0.0205 with the hook: 3.4 times
-more for the same questions**. Your ratio depends on your prompt: a long, stable system prompt and
-many turns widen the gap, and short prompts or long answers narrow it.
+Including output tokens, a conversation cost **$0.0697 with the ARN as model ID and $0.0205 with either fix**, or 3.4 times
+more without caching. This is a small test agent with a long fixed prompt and short answers, which favors caching. Expect a
+different gap with your own prompts.
 
 - Every request in all three modes went to the application inference profile.
 - The token totals match the CloudWatch metrics for each profile exactly.
@@ -100,22 +133,30 @@ export AWS_REGION=eu-west-3
 scripts/compare.py terraform=<runtime-arn> cdk=<runtime-arn> sst=<runtime-arn>
 ```
 
+Two more scripts run locally, without deploying anything:
+
+```bash
+scripts/compare_models.py     # calls seven more models through temporary inference profiles, then deletes the profiles
+scripts/compare_requests.py   # prints how the requests differ, without calling AWS
+```
+
 To use another region or model, change `terraform/variables.tf`, `cdk/cdk.json` and `sst/sst.config.ts`, and the prices
 in `scripts/compare.py`.
 
 ## Good to know
 
-- **Check your own agent.** `cacheReadInputTokens` should be above zero from the second model call.
+- **Activate your tags.** Tags only show up in Cost Explorer once you activate them as cost allocation tags in the AWS
+  Billing console, and [activation is not retroactive](https://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-best-practices.html).
+- **Inference profiles aren't the only option.** AWS lists
+  [other ways to attribute Bedrock costs](https://docs.aws.amazon.com/bedrock/latest/userguide/cost-management.html), for
+  example by the IAM identity that makes the call.
+- **Check your own agent.** With Claude, `cacheReadInputTokens` should be above zero from the second model call.
 - **Update your dashboards.** Bedrock publishes CloudWatch metrics under the profile ID, not the model ID.
 - **Enforce the profile.** The IAM policy here only allows the model through the tagged profile
   (`bedrock:InferenceProfileArn`), so an untagged call gets `AccessDeniedException`.
 - **Validate names early in Terraform.** Bedrock checks the profile's name and description only on creation, so a comma
   in the description passes `plan` and fails `apply`. The `precondition` blocks in
   [`terraform/main.tf`](terraform/main.tf) catch it at plan time.
-- **Which models are affected.** Models that need explicit cache points: we also saw Amazon Nova Pro and Nova 2 Lite
-  lose all caching with the ARN as model ID, and the hook fixed it. GPT-6.1 Sol, GPT-5.5, Grok 4.7, Kimi K3.1 and Amazon
-  Ergo 1.0 kept their caching either way, because Bedrock caches them automatically. Don't use the forced
-  `strategy="anthropic"` outside Claude: all seven of these models rejected the request.
 
 ## License
 

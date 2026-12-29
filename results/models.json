@@ -1,0 +1,464 @@
+[
+ {
+  "model": "eu.amazon.nova-pro-v1:0",
+  "mode": "direct",
+  "repeat": 0,
+  "input": 58,
+  "cache_write": 4489,
+  "cache_read": 21056,
+  "output": 397
+ },
+ {
+  "model": "eu.amazon.nova-pro-v1:0",
+  "mode": "direct",
+  "repeat": 1,
+  "input": 65,
+  "cache_write": 8981,
+  "cache_read": 16530,
+  "output": 400
+ },
+ {
+  "model": "eu.amazon.nova-pro-v1:0",
+  "mode": "arn",
+  "repeat": 0,
+  "input": 25354,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 430
+ },
+ {
+  "model": "eu.amazon.nova-pro-v1:0",
+  "mode": "arn",
+  "repeat": 1,
+  "input": 25301,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 431
+ },
+ {
+  "model": "eu.amazon.nova-pro-v1:0",
+  "mode": "hook",
+  "repeat": 0,
+  "input": 83,
+  "cache_write": 8510,
+  "cache_read": 17048,
+  "output": 445
+ },
+ {
+  "model": "eu.amazon.nova-pro-v1:0",
+  "mode": "hook",
+  "repeat": 1,
+  "input": 78,
+  "cache_write": 8999,
+  "cache_read": 16559,
+  "output": 405
+ },
+ {
+  "model": "eu.amazon.nova-pro-v1:0",
+  "mode": "strategy",
+  "repeat": 0,
+  "error": "ValidationException"
+ },
+ {
+  "model": "eu.amazon.nova-pro-v1:0",
+  "mode": "strategy",
+  "repeat": 1,
+  "error": "ValidationException"
+ },
+ {
+  "model": "eu.amazon.nova-2-lite-v1:0",
+  "mode": "direct",
+  "repeat": 0,
+  "input": 33,
+  "cache_write": 4737,
+  "cache_read": 22132,
+  "output": 298
+ },
+ {
+  "model": "eu.amazon.nova-2-lite-v1:0",
+  "mode": "direct",
+  "repeat": 1,
+  "input": 22,
+  "cache_write": 4793,
+  "cache_read": 22252,
+  "output": 378
+ },
+ {
+  "model": "eu.amazon.nova-2-lite-v1:0",
+  "mode": "arn",
+  "repeat": 0,
+  "input": 26383,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 246
+ },
+ {
+  "model": "eu.amazon.nova-2-lite-v1:0",
+  "mode": "arn",
+  "repeat": 1,
+  "input": 26440,
+  "cache_write": 0,
+  "cache_read": 0,
+  "output": 290
+ },
+ {
+  "model": "eu.amazon.nova-2-lite-v1:0",
+  "mode": "hook",
+  "repeat": 0,
+  "input": 27,
+  "cache_write": 4682,
+  "cache_read": 22096,
+  "output": 271
+ },
+ {
+  "model": "eu.amazon.nova-2-lite-v1:0",
+  "mode": "hook",
+  "repeat": 1,
+  "input": 27,
+  "cache_write": 4738,
+  "cache_read": 22141,
+  "output": 287
+ },
+ {
+  "model": "eu.amazon.nova-2-lite-v1:0",
+  "mode": "strategy",
+  "repeat": 0,
+  "error": "ValidationException"
+ },
+ {
+  "model": "eu.amazon.nova-2-lite-v1:0",
+  "mode": "strategy",
+  "repeat": 1,
+  "error": "ValidationException"
+ },
+ {
+  "model": "global.amazon.ergo-1.0",
+  "mode": "direct",
+  "repeat": 0,
+  "input": 24,
+  "cache_write": 4540,
+  "cache_read": 20526,
+  "output": 839
+ },
+ {
+  "model": "global.amazon.ergo-1.0",
+  "mode": "direct",
+  "repeat": 1,
+  "input": 24,
+  "cache_write": 4893,
+  "cache_read": 21264,
+  "output": 1212
+ },
+ {
+  "model": "global.amazon.ergo-1.0",
+  "mode": "arn",
+  "repeat": 0,
+  "input": 24,
+  "cache_write": 4515,
+  "cache_read": 19884,
+  "output": 810
+ },
+ {
+  "model": "global.amazon.ergo-1.0",
+  "mode": "arn",
+  "repeat": 1,
+  "input": 24,
+  "cache_write": 4521,
+  "cache_read": 20448,
+  "output": 883
+ },
+ {
+  "model": "global.amazon.ergo-1.0",
+  "mode": "hook",
+  "repeat": 0,
+  "input": 24,
+  "cache_write": 4652,
+  "cache_read": 20665,
+  "output": 924
+ },
+ {
+  "model": "global.amazon.ergo-1.0",
+  "mode": "hook",
+  "repeat": 1,
+  "input": 24,
+  "cache_write": 4683,
+  "cache_read": 20803,
+  "output": 978
+ },
+ {
+  "model": "global.amazon.ergo-1.0",
+  "mode": "strategy",
+  "repeat": 0,
+  "error": "ValidationException"
+ },
+ {
+  "model": "global.amazon.ergo-1.0",
+  "mode": "strategy",
+  "repeat": 1,
+  "error": "ValidationException"
+ },
+ {
+  "model": "global.openai.gpt-6.1-sol",
+  "mode": "direct",
+  "repeat": 0,
+  "input": 12,
+  "cache_write": 3604,
+  "cache_read": 17394,
+  "output": 166
+ },
+ {
+  "model": "global.openai.gpt-6.1-sol",
+  "mode": "direct",
+  "repeat": 1,
+  "input": 12,
+  "cache_write": 3606,
+  "cache_read": 17404,
+  "output": 166
+ },
+ {
+  "model": "global.openai.gpt-6.1-sol",
+  "mode": "arn",
+  "repeat": 0,
+  "input": 12,
+  "cache_write": 3608,
+  "cache_read": 17414,
+  "output": 166
+ },
+ {
+  "model": "global.openai.gpt-6.1-sol",
+  "mode": "arn",
+  "repeat": 1,
+  "input": 12,
+  "cache_write": 3606,
+  "cache_read": 17404,
+  "output": 163
+ },
+ {
+  "model": "global.openai.gpt-6.1-sol",
+  "mode": "hook",
+  "repeat": 0,
+  "input": 12,
+  "cache_write": 3607,
+  "cache_read": 17409,
+  "output": 166
+ },
+ {
+  "model": "global.openai.gpt-6.1-sol",
+  "mode": "hook",
+  "repeat": 1,
+  "input": 12,
+  "cache_write": 3604,
+  "cache_read": 17396,
+  "output": 165
+ },
+ {
+  "model": "global.openai.gpt-6.1-sol",
+  "mode": "strategy",
+  "repeat": 0,
+  "error": "ValidationException"
+ },
+ {
+  "model": "global.openai.gpt-6.1-sol",
+  "mode": "strategy",
+  "repeat": 1,
+  "error": "ValidationException"
+ },
+ {
+  "model": "global.openai.gpt-5.5",
+  "mode": "direct",
+  "repeat": 0,
+  "input": 3708,
+  "cache_write": 0,
+  "cache_read": 17359,
+  "output": 247
+ },
+ {
+  "model": "global.openai.gpt-5.5",
+  "mode": "direct",
+  "repeat": 1,
+  "input": 3702,
+  "cache_write": 0,
+  "cache_read": 17362,
+  "output": 231
+ },
+ {
+  "model": "global.openai.gpt-5.5",
+  "mode": "arn",
+  "repeat": 0,
+  "input": 3703,
+  "cache_write": 0,
+  "cache_read": 17368,
+  "output": 238
+ },
+ {
+  "model": "global.openai.gpt-5.5",
+  "mode": "arn",
+  "repeat": 1,
+  "input": 3702,
+  "cache_write": 0,
+  "cache_read": 17394,
+  "output": 237
+ },
+ {
+  "model": "global.openai.gpt-5.5",
+  "mode": "hook",
+  "repeat": 0,
+  "input": 3700,
+  "cache_write": 0,
+  "cache_read": 17349,
+  "output": 249
+ },
+ {
+  "model": "global.openai.gpt-5.5",
+  "mode": "hook",
+  "repeat": 1,
+  "input": 3702,
+  "cache_write": 0,
+  "cache_read": 17356,
+  "output": 246
+ },
+ {
+  "model": "global.openai.gpt-5.5",
+  "mode": "strategy",
+  "repeat": 0,
+  "error": "AccessDeniedException"
+ },
+ {
+  "model": "global.openai.gpt-5.5",
+  "mode": "strategy",
+  "repeat": 1,
+  "error": "AccessDeniedException"
+ },
+ {
+  "model": "global.xai.grok-4.7",
+  "mode": "direct",
+  "repeat": 0,
+  "input": 4357,
+  "cache_write": 0,
+  "cache_read": 18016,
+  "output": 578
+ },
+ {
+  "model": "global.xai.grok-4.7",
+  "mode": "direct",
+  "repeat": 1,
+  "input": 4304,
+  "cache_write": 0,
+  "cache_read": 18016,
+  "output": 549
+ },
+ {
+  "model": "global.xai.grok-4.7",
+  "mode": "arn",
+  "repeat": 0,
+  "input": 4324,
+  "cache_write": 0,
+  "cache_read": 18016,
+  "output": 567
+ },
+ {
+  "model": "global.xai.grok-4.7",
+  "mode": "arn",
+  "repeat": 1,
+  "input": 4461,
+  "cache_write": 0,
+  "cache_read": 17888,
+  "output": 599
+ },
+ {
+  "model": "global.xai.grok-4.7",
+  "mode": "hook",
+  "repeat": 0,
+  "input": 4322,
+  "cache_write": 0,
+  "cache_read": 18016,
+  "output": 563
+ },
+ {
+  "model": "global.xai.grok-4.7",
+  "mode": "hook",
+  "repeat": 1,
+  "input": 4273,
+  "cache_write": 0,
+  "cache_read": 18016,
+  "output": 545
+ },
+ {
+  "model": "global.xai.grok-4.7",
+  "mode": "strategy",
+  "repeat": 0,
+  "error": "AccessDeniedException"
+ },
+ {
+  "model": "global.xai.grok-4.7",
+  "mode": "strategy",
+  "repeat": 1,
+  "error": "AccessDeniedException"
+ },
+ {
+  "model": "global.moonshotai.kimi-k3.1",
+  "mode": "direct",
+  "repeat": 0,
+  "input": 42,
+  "cache_write": 4434,
+  "cache_read": 19745,
+  "output": 875
+ },
+ {
+  "model": "global.moonshotai.kimi-k3.1",
+  "mode": "direct",
+  "repeat": 1,
+  "input": 42,
+  "cache_write": 4319,
+  "cache_read": 19346,
+  "output": 785
+ },
+ {
+  "model": "global.moonshotai.kimi-k3.1",
+  "mode": "arn",
+  "repeat": 0,
+  "input": 42,
+  "cache_write": 4241,
+  "cache_read": 19140,
+  "output": 693
+ },
+ {
+  "model": "global.moonshotai.kimi-k3.1",
+  "mode": "arn",
+  "repeat": 1,
+  "input": 42,
+  "cache_write": 4205,
+  "cache_read": 19068,
+  "output": 652
+ },
+ {
+  "model": "global.moonshotai.kimi-k3.1",
+  "mode": "hook",
+  "repeat": 0,
+  "input": 42,
+  "cache_write": 4332,
+  "cache_read": 19364,
+  "output": 820
+ },
+ {
+  "model": "global.moonshotai.kimi-k3.1",
+  "mode": "hook",
+  "repeat": 1,
+  "input": 42,
+  "cache_write": 4280,
+  "cache_read": 19233,
+  "output": 736
+ },
+ {
+  "model": "global.moonshotai.kimi-k3.1",
+  "mode": "strategy",
+  "repeat": 0,
+  "error": "ValidationException"
+ },
+ {
+  "model": "global.moonshotai.kimi-k3.1",
+  "mode": "strategy",
+  "repeat": 1,
+  "error": "ValidationException"
+ }
+]

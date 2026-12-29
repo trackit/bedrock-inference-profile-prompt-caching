@@ -1,9 +1,9 @@
 """Strands agent on AgentCore that shows how the model id you give Strands affects prompt caching.
 
 Each request picks a `mode`:
-  arn       the trap: the application inference profile ARN is the Strands model_id
-  hook      the fix: Strands keeps the real model id, the ARN is swapped in just before the request leaves
-  strategy  Claude-only shortcut: ARN as model_id, with the cache strategy forced
+  arn       the application inference profile ARN is the Strands model_id, which turns automatic caching off
+  strategy  the documented fix for Claude: ARN as model_id, with the cache strategy set explicitly
+  hook      Strands keeps the real model id, the ARN is swapped in just before the request leaves
   untagged  no profile at all, to show that the IAM policy refuses calls that skip the tagged profile
 """
 
